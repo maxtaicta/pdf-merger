@@ -1,0 +1,16 @@
+# 仮想環境
+.venv/
+
+# テストPDF
+pdf/
+
+# 出力PDF
+merged*.pdf
+
+# Pythonキャッシュ
+__pycache__/
+
+*.pyc
+
+# OSファイル
+.DS_Store
